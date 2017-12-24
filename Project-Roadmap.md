@@ -1,4 +1,4 @@
-I'm just trying to get the ball rolling. Consider this to be a "mockumentary" of the real design document.  
+I'm just trying to get the ball rolling. Consider this to be a "mockument" of the real design document.  
 
 # Basic Design Philosophies:
 (for now in no particular order)
