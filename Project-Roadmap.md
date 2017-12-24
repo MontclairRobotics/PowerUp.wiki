@@ -25,4 +25,9 @@ The code structure should, where possible, follow the robot's structure. Physica
 ## Who's the Boss:
 Code that controls the robot should be able to connect to autonomous and teleop code via the same interface. So the drivetrain code should run the same way and be controlled the same way regardless of whether an autonomous or teleop routine is running. This may sound simple and obvious but is often not done. It requires that information gathering/decision making processes be isolated from execution processes. 
 
+## The answer is 6. Now just figure out the units:
+Control requests should be expressed using the most complete convenient real-world units. Drive speed can be expressed as a fraction of unity (0-1). But if encoders exist on a suitable (non-slip) drivetrain, speed could be expressed as feet/second. In isolation this might seem like a minor change, but it implies not just the existance, but the use of feedback control. Additionally, another function might request the drivetrain to travel some distance. It would be in keeping with this approach that the distance also be expressed in feet (possibly with a max speed in feet/second). It may be that while the drivetrain uses on consistent set of units. A manipulator might use another like inches instead of feet. As long as the devices are fully independent this should be okay, but if they work together, then common units would be preferable.
+ 
+
+
 Now just write it.    
