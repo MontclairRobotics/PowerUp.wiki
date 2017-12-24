@@ -19,7 +19,7 @@ The program will be based on the Sprocket framework. Wherever appropriate Sprock
 ## Robot Class:
 The class Robot is deployed to hardware. To handle multiple version of robot functionality in the master branch, the Robot  class should be an empty class which extends some other class containing the implementation to be used. 
 
-## Ontogeny recapitulates phylogeny
+## Ontogeny recapitulates phylogeny:
 The code structure should, where possible, follow the robot's structure. Physical modules that operate independently as a unit can be modeled, programmed, and controlled independently as units. This can be done by writing controller classes that manage the modules. For example, on our Steamworks robot, opening and closing the Gear manipulator operates independently of the climbing mechanism. The Gear manipulator has logic and feedback involving two motors and four switch that can be encapsulated into a "set and forget" control scheme that provides abstracted inputs/outputs. This same abstracted interface can be used by the teleop and autonomous routines. The request could be Gear.Request.Open, Gear.Request.Close, or Gear.Request.Nil and the feedback could be Gear.Status.Open, Gear.Status.Closing, Gear.Status.Closed, or Gear.Status.Opening. Often these controllers can be implemented as state machines. Of course this approach can be nested and continuing with this example each of the two jaws of the Gear manipulator can be abstracted with a controller class containing a state machine of its own leaving the Gear manipulator controller class to manage the coordination of the two jaw controller classes. 
 
 Now just write it.    
